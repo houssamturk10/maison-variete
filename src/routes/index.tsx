@@ -7,7 +7,6 @@ import {
   MapPin,
   Clock,
   Instagram,
-  Facebook,
   Plus,
   Minus,
   X,
@@ -268,8 +267,7 @@ function Index() {
           <div className="hidden md:flex items-center gap-8 text-sm">
             {[
               { label: "Home", href: "#top" },
-              { label: "Cookies", href: "#cookies" },
-              { label: "Drinks", href: "#drinks" },
+              { label: "Menu", href: "#categories" },
               { label: "About", href: "#about" },
               { label: "Contact", href: "#contact" },
             ].map((l) => (
@@ -317,8 +315,7 @@ function Index() {
           <nav className="flex-1 px-6 py-4 flex flex-col">
             {[
               { label: "Home", href: "#top" },
-              { label: "Cookies", href: "#cookies" },
-              { label: "Drinks", href: "#drinks" },
+              { label: "Menu", href: "#categories" },
               { label: "About", href: "#about" },
               { label: "Contact", href: "#contact" },
             ].map((l) => (
@@ -589,7 +586,7 @@ function Index() {
               Handcrafted cookies and slow-poured beverages, made with quiet attention.
             </p>
             <div className="flex gap-3 mt-6">
-              {[Instagram, TikTok, Facebook].map((Icon, i) => (
+              {[Instagram].map((Icon, i) => (
                 <a
                   key={i}
                   href="#"

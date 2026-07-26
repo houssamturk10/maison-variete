@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useState, type ComponentType, type ReactNode } from "react";
-import { Home, Menu, X, Instagram, Facebook, ArrowLeft } from "lucide-react";
+import { Home, Menu, X, Instagram, ArrowLeft } from "lucide-react";
 import { Toaster } from "@/components/ui/sonner";
 import { SelectionButton } from "@/components/SelectionButton";
 import { useSelection } from "@/lib/selection";
@@ -9,8 +9,7 @@ type IconType = ComponentType<{ className?: string }>;
 
 const NAV = [
   { label: "Home", to: "/" as const },
-  { label: "Cookies", to: "/cookies" as const },
-  { label: "Drinks", to: "/coffee" as const },
+  { label: "Menu", to: "/" as const, hash: "categories" },
   { label: "About", to: "/" as const, hash: "about" },
   { label: "Contact", to: "/" as const, hash: "contact" },
 ];
@@ -117,7 +116,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
               Handcrafted cookies and slow-poured beverages, made with quiet attention.
             </p>
             <div className="flex gap-3 mt-6">
-              {[Instagram, Facebook].map((Icon, i) => (
+              {[Instagram].map((Icon, i) => (
                 <a
                   key={i}
                   href="#"
