@@ -91,7 +91,7 @@ export function SelectionProvider({ children }: { children: ReactNode }) {
     'vanilla-iced-latte': 1,
     'iced-spanish-latte': 1.26,
     'cinnamon-roll-latte': 1.71,
-    'sig-birthday-cake-cookie': 1.25,
+    'sig-birthday-cake-cookie': 1.44,
     'sig-rocky-road-cookie': 1.25,
   });
   const [savedPosition, setSavedPosition] = useState<
@@ -99,11 +99,14 @@ export function SelectionProvider({ children }: { children: ReactNode }) {
   >({
     'cinnamon-roll-latte': { x: 49.11, y: 63.79 },
     'iced-americano': { x: 49.44, y: 57.69 },
-    'iced-latte': { x: 53.21, y: 48.94 },
+    'iced-latte': { x: 51.84, y: 55.28 },
     'iced-spanish-latte': { x: 47.57, y: 91.38 },
     'iced-strawberry-matcha-latte': { x: 49.58, y: 73.77 },
+    'iced-vanilla-matcha-latte': { x: 47.61, y: 47.3 },
+    'sig-birthday-cake-cookie': { x: 51.58, y: 48.99 },
     'vanilla-iced-latte': { x: 51.29, y: 64.9 },
   });
+
   const [savedRotate, setSavedRotate] = useState<Record<string, number>>({});
   const [isOpen, setIsOpen] = useState(false);
   const [hydrated, setHydrated] = useState(false);
