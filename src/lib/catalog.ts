@@ -21,7 +21,7 @@ export const COOKIE_PRODUCTS: CatalogProduct[] = [
     desc: "A soft, chewy cookie topped with a delicate sprinkle of sugar.",
     price: 3.0,
     addOns: [{ id: "sugar", label: "Sugar", price: 0 }],
-    image: "/__l5e/assets-v1/14834043-bc38-419c-be67-45ad1f81f2c2/cookie-vanilla.png",
+    image: "/__l5e/assets-v1/edb18f6b-a79f-4eff-a366-921f3acb02fa/cookie-vanilla.png",
   },
   {
     id: "cinnamon",
@@ -29,7 +29,7 @@ export const COOKIE_PRODUCTS: CatalogProduct[] = [
     desc: "A soft, chewy cookie perfectly mixed with cinnamon sugar.",
     price: 3.0,
     addOns: [{ id: "cinnamon-sugar", label: "Cinnamon Sugar", price: 0 }],
-    image: "/__l5e/assets-v1/9bba0606-09bc-43c4-8491-576b7d4a6567/cookie-cinnamon.jpg",
+    image: "/__l5e/assets-v1/151e4858-248e-4550-8a20-9b132d25c404/cookie-cinnamon.jpg",
   },
   {
     id: "chocolate-chunks",
@@ -40,7 +40,7 @@ export const COOKIE_PRODUCTS: CatalogProduct[] = [
       { id: "sea-salt", label: "Sea Salt", price: 0 },
       { id: "extra-choc", label: "Extra Chocolate Chunks", price: 0.5 },
     ],
-    image: "/__l5e/assets-v1/b875c1d4-d97b-414a-a95f-e2beef10dd5e/cookie-chocolate-chunks.png",
+    image: "/__l5e/assets-v1/2b0416b0-1d5c-4817-896a-4e5ce84bbefe/cookie-chocolate-chunks.png",
   },
   {
     id: "cookies-cream",
@@ -51,7 +51,7 @@ export const COOKIE_PRODUCTS: CatalogProduct[] = [
       { id: "extra-choc", label: "Extra Chocolate Chunks", price: 0.5 },
       { id: "extra-cc", label: "Extra Cookies & Cream Bits", price: 0.5 },
     ],
-    image: "/__l5e/assets-v1/2269a25e-da12-484e-a649-3c0ac62e4b1a/cookie-cookies-cream.png",
+    image: "/__l5e/assets-v1/d596d7eb-0948-4392-9ca6-aad366fe31c5/cookie-cookies-cream.png",
   },
   {
     id: "peanut-butter",
@@ -64,7 +64,7 @@ export const COOKIE_PRODUCTS: CatalogProduct[] = [
       { id: "extra-pretzels", label: "Extra Pretzels", price: 0.5 },
       { id: "extra-pb", label: "Extra Peanut Butter", price: 0.5 },
     ],
-    image: "/__l5e/assets-v1/5a475745-9a14-4866-975f-dba6f0ca5fe6/cookie-peanut-butter.png",
+    image: "/__l5e/assets-v1/ab6bbec8-f10f-4278-877e-6a9b99c04e4f/cookie-peanut-butter.png",
   },
 ];
 
@@ -80,7 +80,7 @@ export const MATCHA_PRODUCTS: CatalogProduct[] = [
       { id: "vanilla-cold-foam", label: "Vanilla Sweet Cream Cold Foam", price: 0.5 },
       { id: "matcha-cold-foam", label: "Matcha Sweet Cream Cold Foam", price: 0.5 },
     ],
-    image: "/__l5e/assets-v1/9bf6d4c6-3068-4c83-a8ae-2a039374fbe8/matcha-vanilla.jpg",
+    image: "/__l5e/assets-v1/683848ed-0c02-4eed-a071-c85b6ad68d48/matcha-vanilla.jpg",
   },
   {
     id: "iced-strawberry-matcha-latte",
@@ -94,7 +94,7 @@ export const MATCHA_PRODUCTS: CatalogProduct[] = [
       { id: "strawberry-cold-foam", label: "Strawberry Sweet Cream Cold Foam", price: 0.5 },
       { id: "matcha-cold-foam", label: "Matcha Sweet Cream Cold Foam", price: 0.5 },
     ],
-    image: "/__l5e/assets-v1/1d91bd09-93d9-4b9c-88c0-0d0021f33900/strawberry-matcha-3.png",
+    image: "/__l5e/assets-v1/839292ee-2f46-4737-9e33-f144554e5282/strawberry-matcha-3.png",
   },
 ];
 
@@ -106,7 +106,7 @@ export const CAKE_PRODUCTS: CatalogProduct[] = [
 8-10 serving`,
     price: 15,
     addOns: [{ id: "candied-oranges", label: "Candied Oranges", price: 0.5 }],
-    image: "/__l5e/assets-v1/8bdb7966-e533-4060-996c-1bb79f8e0b13/cake-orange-loaf.jpg"
+    image: "/__l5e/assets-v1/51c22b0a-2c55-4211-a845-8c88a58e23fb/cake-orange-loaf.jpg"
   },
   {
     id: "strawberry-cream",
@@ -122,7 +122,7 @@ export const CAKE_PRODUCTS: CatalogProduct[] = [
       { id: "extra-strawberry-sauce", label: "Extra Strawberry Sauce", price: 0.5 },
       { id: "fresh-strawberries", label: "Fresh Strawberries", price: 0.5 },
     ],
-    image: "/__l5e/assets-v1/4de82b5d-b64d-49f4-aaaf-5cbc578c64de/cake-strawberry-cream.jpg"
+    image: "/__l5e/assets-v1/69b26e5d-aae4-4de6-bdcf-62a457856357/cake-strawberry-cream.jpg"
   },
   {
     id: "triple-chocolate",
@@ -140,7 +140,7 @@ export const CAKE_PRODUCTS: CatalogProduct[] = [
       { id: "chocolate-chips", label: "Chocolate Chips", price: 0.5 },
       { id: "candied-oranges", label: "Candied Oranges", price: 0.5 },
     ],
-    image: "/__l5e/assets-v1/3d5462ab-2ef6-4999-9fc6-c18c96fa4a66/cake-triple-chocolate.jpg"
+    image: "/__l5e/assets-v1/58a4dadd-92d5-4c52-986b-c430ce46a3d5/cake-triple-chocolate.jpg"
   },
 ];
 
@@ -155,7 +155,7 @@ export const COFFEE_PRODUCTS: CatalogProduct[] = [
       { id: "banana-cold-foam", label: "Banana Sweet Cream Cold Foam", price: 0.5 },
       { id: "cinnamon-cold-foam", label: "Cinnamon Sweet Cream Cold Foam", price: 0.5 },
     ],
-    image: "/__l5e/assets-v1/8bb020f4-efc0-4efe-a529-772122acb5c3/coffee-americano.jpg",
+    image: "/__l5e/assets-v1/d6017188-e640-4608-93f2-9dc1222c77a6/coffee-americano.jpg",
   },
   {
     id: "iced-latte",
@@ -163,7 +163,7 @@ export const COFFEE_PRODUCTS: CatalogProduct[] = [
     desc: "Bold espresso and chilled milk over ice. Simple and classic.",
     price: 3.0,
     addOns: [{ id: "extra-espresso", label: "Extra Espresso Shot", price: 0.5 }],
-    image: "/__l5e/assets-v1/9ae131bd-3f27-4a01-bafb-5d6f057bc0fa/coffee-latte.jpg",
+    image: "/__l5e/assets-v1/09df241f-49bd-4976-a60e-5553e5328f98/coffee-latte.jpg",
   },
   {
     id: "vanilla-iced-latte",
@@ -175,7 +175,7 @@ export const COFFEE_PRODUCTS: CatalogProduct[] = [
       { id: "extra-vanilla", label: "Extra Vanilla Syrup", price: 0.5 },
       { id: "vanilla-cold-foam", label: "Vanilla Sweet Cream Cold Foam", price: 0.5 },
     ],
-    image: "/__l5e/assets-v1/6b26a894-91a3-48e2-ae4a-b46ef64dad4e/coffee-vanilla-latte.png",
+    image: "/__l5e/assets-v1/3f90f195-afda-45d2-85cc-ad6379b8be89/coffee-vanilla-latte.png",
   },
   {
     id: "iced-spanish-latte",
@@ -183,7 +183,7 @@ export const COFFEE_PRODUCTS: CatalogProduct[] = [
     desc: "Bold espresso sweetened with rich, velvety condensed milk.",
     price: 3.5,
     addOns: [{ id: "extra-condensed-milk", label: "Extra Condensed Milk", price: 0.5 }],
-    image: "/__l5e/assets-v1/d9e04bbf-0013-4137-8d4f-12b7d658c2a0/coffee-spanish-latte.png",
+    image: "/__l5e/assets-v1/91305eb1-1420-44b5-aa80-1f48c18558cc/coffee-spanish-latte.png",
   },
   {
     id: "cinnamon-roll-latte",
@@ -195,7 +195,7 @@ export const COFFEE_PRODUCTS: CatalogProduct[] = [
       { id: "extra-brown-sugar-cinnamon", label: "Extra Brown Sugar Cinnamon Syrup", price: 0.5 },
       { id: "cinnamon-cold-foam", label: "Cinnamon Sweet Cream Cold Foam", price: 0.5 },
     ],
-    image: "/__l5e/assets-v1/e93e7a87-45a6-4dae-a3fd-bb675ee40620/coffee-cinnamon-roll-latte.png",
+    image: "/__l5e/assets-v1/28b9d9db-00ea-4485-a1da-7149e52fe75c/coffee-cinnamon-roll-latte.png",
   },
 ];
 

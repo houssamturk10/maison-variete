@@ -116,7 +116,7 @@ const specials: CatalogProduct[] = SPECIAL_ITEMS
         name: "Triple Chocolate cake", 
         price: 10, 
         desc, 
-        image: "/__l5e/assets-v1/6e793b27-ebae-4530-a853-8efec4770881/special-1.png",
+        image: "/__l5e/assets-v1/081bd160-58b6-4afb-b87d-56bf5466c574/special-1.png",
         hasServing: false,
         addOns: [
           { id: "birthday-sprinkles", label: "birthday sprinkles", price: 0.25 }
@@ -137,7 +137,7 @@ const signatures: CatalogProduct[] = [
       { id: "extra-sprinkles", label: "Extra Sprinkles", price: 0.5 },
       { id: "extra-white-choc", label: "Extra White Chocolate Chunks", price: 0.5 },
     ],
-    image: "/__l5e/assets-v1/2cb260dd-b720-4d8e-b8f0-45f4e46e10ec/sig-birthday-cake-cookie.png",
+    image: "/__l5e/assets-v1/91e0a355-dda1-43e0-8c8c-a9fe886d045a/sig-birthday-cake-cookie.png",
   },
   {
     id: "sig-rocky-road-cookie",
@@ -145,7 +145,7 @@ const signatures: CatalogProduct[] = [
     desc: "A soft, chewy cookie packed with rich chocolate chunks, jelly bears, marshmallows, and crunchy salted pretzels for the ultimate sweet-and-salty bite.",
     price: 4.0,
     addOns: [{ id: "sea-salt", label: "Sea Salt", price: 0 }],
-    image: "/__l5e/assets-v1/451bf8fb-e058-4429-85ce-fc59952b565c/sig-2.jpg",
+    image: "/__l5e/assets-v1/2d473456-e0ce-4893-b507-2938ab9af2e9/sig-2.jpg",
   },
   {
     id: "sig-honeycomb-chamomile-cake",
@@ -160,7 +160,7 @@ const signatures: CatalogProduct[] = [
     addOns: [
       { id: "extra-white-choc-ganache", label: "Extra White Chocolate Ganache", price: 0.5 },
     ],
-    image: "/__l5e/assets-v1/314ec20c-bbd6-41e9-98bf-67ac31772fce/sig-3.jpg",
+    image: "/__l5e/assets-v1/66a18f34-480a-429f-9d52-b859250a43b3/sig-3.jpg",
   },
 ];
 
