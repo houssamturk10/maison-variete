@@ -14,33 +14,7 @@ export type Database = {
   }
   public: {
     Tables: {
-      photo_adjustments: {
-        Row: {
-          pos_x: number
-          pos_y: number
-          product_id: string
-          rotate: number
-          updated_at: string
-          zoom: number
-        }
-        Insert: {
-          pos_x?: number
-          pos_y?: number
-          product_id: string
-          rotate?: number
-          updated_at?: string
-          zoom?: number
-        }
-        Update: {
-          pos_x?: number
-          pos_y?: number
-          product_id?: string
-          rotate?: number
-          updated_at?: string
-          zoom?: number
-        }
-        Relationships: []
-      }
+      [_ in never]: never
     }
     Views: {
       [_ in never]: never
