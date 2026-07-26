@@ -7,6 +7,7 @@ import {
   MapPin,
   Clock,
   Instagram,
+  TikTok,
   Plus,
   Minus,
   X,
@@ -586,7 +587,7 @@ function Index() {
               Handcrafted cookies and slow-poured beverages, made with quiet attention.
             </p>
             <div className="flex gap-3 mt-6">
-              {[Instagram, TikTok, Facebook].map((Icon, i) => (
+              {[Instagram, TikTok].map((Icon, i) => (
                 <a
                   key={i}
                   href="#"
