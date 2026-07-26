@@ -9,38 +9,129 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as MatchaRouteImport } from './routes/matcha'
+import { Route as CookiesRouteImport } from './routes/cookies'
+import { Route as CoffeeRouteImport } from './routes/coffee'
+import { Route as CakesRouteImport } from './routes/cakes'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AdminPhotosRouteImport } from './routes/admin.photos'
 
+const MatchaRoute = MatchaRouteImport.update({
+  id: '/matcha',
+  path: '/matcha',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CookiesRoute = CookiesRouteImport.update({
+  id: '/cookies',
+  path: '/cookies',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CoffeeRoute = CoffeeRouteImport.update({
+  id: '/coffee',
+  path: '/coffee',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CakesRoute = CakesRouteImport.update({
+  id: '/cakes',
+  path: '/cakes',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AdminPhotosRoute = AdminPhotosRouteImport.update({
+  id: '/admin/photos',
+  path: '/admin/photos',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/cakes': typeof CakesRoute
+  '/coffee': typeof CoffeeRoute
+  '/cookies': typeof CookiesRoute
+  '/matcha': typeof MatchaRoute
+  '/admin/photos': typeof AdminPhotosRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/cakes': typeof CakesRoute
+  '/coffee': typeof CoffeeRoute
+  '/cookies': typeof CookiesRoute
+  '/matcha': typeof MatchaRoute
+  '/admin/photos': typeof AdminPhotosRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/cakes': typeof CakesRoute
+  '/coffee': typeof CoffeeRoute
+  '/cookies': typeof CookiesRoute
+  '/matcha': typeof MatchaRoute
+  '/admin/photos': typeof AdminPhotosRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/cakes'
+    | '/coffee'
+    | '/cookies'
+    | '/matcha'
+    | '/admin/photos'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to: '/' | '/cakes' | '/coffee' | '/cookies' | '/matcha' | '/admin/photos'
+  id:
+    | '__root__'
+    | '/'
+    | '/cakes'
+    | '/coffee'
+    | '/cookies'
+    | '/matcha'
+    | '/admin/photos'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  CakesRoute: typeof CakesRoute
+  CoffeeRoute: typeof CoffeeRoute
+  CookiesRoute: typeof CookiesRoute
+  MatchaRoute: typeof MatchaRoute
+  AdminPhotosRoute: typeof AdminPhotosRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/matcha': {
+      id: '/matcha'
+      path: '/matcha'
+      fullPath: '/matcha'
+      preLoaderRoute: typeof MatchaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cookies': {
+      id: '/cookies'
+      path: '/cookies'
+      fullPath: '/cookies'
+      preLoaderRoute: typeof CookiesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/coffee': {
+      id: '/coffee'
+      path: '/coffee'
+      fullPath: '/coffee'
+      preLoaderRoute: typeof CoffeeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cakes': {
+      id: '/cakes'
+      path: '/cakes'
+      fullPath: '/cakes'
+      preLoaderRoute: typeof CakesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/': {
       id: '/'
       path: '/'
@@ -48,22 +139,24 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/admin/photos': {
+      id: '/admin/photos'
+      path: '/admin/photos'
+      fullPath: '/admin/photos'
+      preLoaderRoute: typeof AdminPhotosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  CakesRoute: CakesRoute,
+  CoffeeRoute: CoffeeRoute,
+  CookiesRoute: CookiesRoute,
+  MatchaRoute: MatchaRoute,
+  AdminPhotosRoute: AdminPhotosRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
-
-import type { getRouter } from './router.tsx'
-import type { startInstance } from './start.ts'
-declare module '@tanstack/react-start' {
-  interface Register {
-    ssr: true
-    router: Awaited<ReturnType<typeof getRouter>>
-    config: Awaited<ReturnType<typeof startInstance.getOptions>>
-  }
-}
