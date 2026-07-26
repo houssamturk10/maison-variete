@@ -586,7 +586,7 @@ function Index() {
               Handcrafted cookies and slow-poured beverages, made with quiet attention.
             </p>
             <div className="flex gap-3 mt-6">
-              {[Instagram].map((Icon, i) => (
+              {[Instagram, TikTok].map((Icon, i) => (
                 <a
                   key={i}
                   href="#"
