@@ -1,5 +1,6 @@
 import { ShoppingBag, X, Plus, Minus, Trash2 } from "lucide-react";
 import { useSelection } from "@/lib/selection";
+import { buildOrderReceipt, openWhatsAppOrder } from "@/lib/whatsapp";
 import { useEffect } from "react";
 
 export function SelectionButton() {
@@ -49,7 +50,14 @@ export function SelectionDrawer() {
     };
   }, [isOpen, close]);
 
+  const placeOrder = () => {
+    if (items.length === 0) return;
+    openWhatsAppOrder(buildOrderReceipt(items, total));
+    // Cart is intentionally preserved until the customer clears it.
+  };
+
   if (!isOpen) return null;
+
 
   return (
     <div className="fixed inset-0 z-[110] flex" onClick={close}>
