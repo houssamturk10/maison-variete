@@ -169,10 +169,11 @@ export function SelectionDrawer() {
               <span className="font-serif text-2xl">${total.toFixed(2)}</span>
             </div>
             <button
+              onClick={placeOrder}
               className="w-full h-12 rounded-full text-xs tracking-[0.25em] uppercase transition-all hover:scale-[1.01]"
               style={{ background: "#1F1F1F", color: "#F8F8F6" }}
             >
-              Proceed to Checkout
+              Place Order
             </button>
             <button
               onClick={clear}
