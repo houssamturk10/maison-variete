@@ -1,0 +1,1 @@
+ALTER TABLE public.photo_adjustments ADD COLUMN IF NOT EXISTS rotate numeric NOT NULL DEFAULT 0;
