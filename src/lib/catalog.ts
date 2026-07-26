@@ -182,7 +182,10 @@ export const COFFEE_PRODUCTS: CatalogProduct[] = [
     name: "Iced Spanish Latte",
     desc: "Bold espresso sweetened with rich, velvety condensed milk.",
     price: 3.5,
-    addOns: [{ id: "extra-condensed-milk", label: "Extra Condensed Milk", price: 0.5 }],
+    addOns: [
+      { id: "extra-condensed-milk", label: "Extra Condensed Milk", price: 0.5 },
+      { id: "extra-espresso", label: "Extra Espresso Shot", price: 1 },
+    ],
     image: "/__l5e/assets-v1/91305eb1-1420-44b5-aa80-1f48c18558cc/coffee-spanish-latte.png",
   },
   {

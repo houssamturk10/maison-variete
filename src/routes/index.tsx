@@ -598,14 +598,6 @@ function Index() {
             </div>
           </div>
 
-          <div className="mt-16 pt-8 border-t border-foreground/10 flex flex-col sm:flex-row justify-between text-xs text-muted-foreground">
-            <div>© 2026 Maison Varietes. All quiet rights reserved.</div>
-            <div className="flex gap-6 mt-4 sm:mt-0">
-              <a href="#" className="hover:text-foreground transition-colors">Privacy</a>
-              <a href="#" className="hover:text-foreground transition-colors">Terms</a>
-              <a href="#" className="hover:text-foreground transition-colors">Imprint</a>
-            </div>
-          </div>
         </div>
       </section>
 

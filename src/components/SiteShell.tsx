@@ -142,9 +142,6 @@ export function SiteShell({ children }: { children: ReactNode }) {
               ))}
             </div>
           </div>
-          <div className="mt-12 pt-8 border-t border-foreground/10 text-center text-xs text-muted-foreground">
-            © 2026 Maison Variétés. All quiet rights reserved.
-          </div>
         </div>
       </section>
     </div>
