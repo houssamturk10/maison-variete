@@ -131,15 +131,24 @@ export function SiteShell({ children }: { children: ReactNode }) {
               Handcrafted cookies and slow-poured beverages, made with quiet attention.
             </p>
             <div className="flex gap-3 mt-6">
-              {[Instagram, TikTok].map((Icon, i) => (
-                <a
-                  key={i}
-                  href="#"
-                  className="w-10 h-10 rounded-full glass flex items-center justify-center hover:shadow-glow transition-all"
-                >
-                  <Icon className="w-4 h-4" />
-                </a>
-              ))}
+              <a
+                href="https://www.instagram.com/maison_varietes?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-10 h-10 rounded-full glass flex items-center justify-center hover:shadow-glow transition-all"
+                aria-label="Instagram"
+              >
+                <Instagram className="w-4 h-4" />
+              </a>
+              <a
+                href="https://www.tiktok.com/@varit209?is_from_webapp=1&sender_device=pc"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-10 h-10 rounded-full glass flex items-center justify-center hover:shadow-glow transition-all"
+                aria-label="TikTok"
+              >
+                <TikTok className="w-4 h-4" />
+              </a>
             </div>
           </div>
         </div>
