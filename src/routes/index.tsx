@@ -587,7 +587,7 @@ function Index() {
             </p>
             <div className="flex gap-3 mt-6">
               <a
-                href="https://www.instagram.com/maison_varietes?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                href="https://www.instagram.com/maison_varietes/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full glass flex items-center justify-center hover:shadow-glow transition-all"
