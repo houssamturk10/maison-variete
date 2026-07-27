@@ -847,7 +847,7 @@ function SpecialCard({
         </div>
         <p className="text-sm text-muted-foreground mb-5 leading-relaxed">{product.desc}</p>
         {product.id === "triple-chocolate" && (
-          <p className="text-sm text-muted-foreground font-medium mb-5">serves 2-3</p>
+          <p className="text-sm text-muted-foreground font-medium mb-5">serves 1-2</p>
         )}
         <div className="mt-auto flex flex-col gap-2">
           <div className="flex gap-2 flex-nowrap items-stretch">
