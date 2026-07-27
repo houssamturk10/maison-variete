@@ -55,7 +55,7 @@ export const COOKIE_PRODUCTS: CatalogProduct[] = [
   },
   {
     id: "peanut-butter",
-    name: "Peanut Butter Cookie",
+    name: "Peanut Butter",
     desc: "A soft, chewy cookie filled with creamy peanut butter, milk and white chocolate, and salty pretzels.",
     price: 3.5,
     addOns: [
