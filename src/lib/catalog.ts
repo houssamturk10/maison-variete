@@ -5,10 +5,7 @@ export type CatalogProduct = {
   name: string;
   desc: string;
   price: number;
-  prices?: {
-    "5-6": number;
-    "8-10": number;
-  };
+  prices?: Partial<Record<Serving, number>>;
   addOns: AddOn[];
   hasServing?: boolean;
   image?: string;
