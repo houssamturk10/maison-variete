@@ -527,13 +527,18 @@ function Index() {
         <div className="grid grid-cols-2 md:grid-cols-4 auto-rows-[200px] gap-4">
           {galleryImages.map((g, i) => (
             <div
-              key={i}
+              key={g.id}
               className={`${g.h} rounded-3xl overflow-hidden shadow-soft hover:shadow-luxury group cursor-pointer`}
             >
               <img
                 src={g.src}
+                data-product-id={g.id}
                 alt={`Gallery ${i + 1}`}
                 loading="lazy"
+                style={{
+                  transform: `scale(${selection.getSavedZoom(g.id)})`,
+                  objectPosition: `${selection.getSavedPosition(g.id).x}% ${selection.getSavedPosition(g.id).y}%`,
+                }}
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
               />
             </div>
