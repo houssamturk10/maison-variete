@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
+import { SOCIAL, isMobileDevice, openSocial } from "@/lib/social";
 import {
   ShoppingBag,
   Heart,
@@ -587,18 +588,30 @@ function Index() {
             </p>
             <div className="flex gap-3 mt-6">
               <a
-                href="https://www.instagram.com/maison_varietes/"
+                href={SOCIAL.instagram.web}
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={(e) => {
+                  if (isMobileDevice()) {
+                    e.preventDefault();
+                    openSocial("instagram");
+                  }
+                }}
                 className="w-10 h-10 rounded-full glass flex items-center justify-center hover:shadow-glow transition-all"
                 aria-label="Instagram"
               >
                 <Instagram className="w-4 h-4" />
               </a>
               <a
-                href="https://www.tiktok.com/@varit209?is_from_webapp=1&sender_device=pc"
+                href={SOCIAL.tiktok.web}
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={(e) => {
+                  if (isMobileDevice()) {
+                    e.preventDefault();
+                    openSocial("tiktok");
+                  }
+                }}
                 className="w-10 h-10 rounded-full glass flex items-center justify-center hover:shadow-glow transition-all"
                 aria-label="TikTok"
               >
