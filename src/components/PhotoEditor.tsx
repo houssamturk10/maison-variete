@@ -365,6 +365,10 @@ function EditIconButton({
 const ALWAYS_ON_IDS = new Set<string>([
   "sig-birthday-cake-cookie",
   "sig-rocky-road-cookie",
+  "gallery-1",
+  "gallery-2",
+  "gallery-3",
+  "gallery-4",
 ]);
 
 export function PhotoEditor() {
