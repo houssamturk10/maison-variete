@@ -199,9 +199,10 @@ export const COFFEE_PRODUCTS: CatalogProduct[] = [
   },
 ];
 
-export type Serving = "5-6" | "8-10";
+export type Serving = "5-6" | "7-8" | "8-10";
 export const SERVING_LABELS: Record<Serving, string> = {
   "5-6": "5–6 Servings",
+  "7-8": "7–8 Servings",
   "8-10": "8–10 Servings",
 };
 
