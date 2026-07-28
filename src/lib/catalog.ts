@@ -5,10 +5,7 @@ export type CatalogProduct = {
   name: string;
   desc: string;
   price: number;
-  prices?: {
-    "5-6": number;
-    "8-10": number;
-  };
+  prices?: Partial<Record<Serving, number>>;
   addOns: AddOn[];
   hasServing?: boolean;
   image?: string;
@@ -103,7 +100,7 @@ export const CAKE_PRODUCTS: CatalogProduct[] = [
     id: "orange-loaf",
     name: "Orange Loaf",
     desc: `A moist orange cake infused with fresh, zesty citrus and topped with a sweet orange glaze.
-8-10 serving`,
+7-8 serving`,
     price: 20,
     addOns: [{ id: "candied-oranges", label: "Candied Oranges", price: 2 }],
     image: "/__l5e/assets-v1/51c22b0a-2c55-4211-a845-8c88a58e23fb/cake-orange-loaf.jpg"
@@ -115,7 +112,7 @@ export const CAKE_PRODUCTS: CatalogProduct[] = [
     price: 20,
     prices: {
       "5-6": 20,
-      "8-10": 30
+      "7-8": 30
     },
     hasServing: true,
     addOns: [
@@ -131,7 +128,7 @@ export const CAKE_PRODUCTS: CatalogProduct[] = [
     price: 20,
     prices: {
       "5-6": 20,
-      "8-10": 30
+      "7-8": 30
     },
     hasServing: true,
     addOns: [
@@ -202,9 +199,10 @@ export const COFFEE_PRODUCTS: CatalogProduct[] = [
   },
 ];
 
-export type Serving = "5-6" | "8-10";
+export type Serving = "5-6" | "7-8" | "8-10";
 export const SERVING_LABELS: Record<Serving, string> = {
   "5-6": "5–6 Servings",
+  "7-8": "7–8 Servings",
   "8-10": "8–10 Servings",
 };
 
@@ -219,7 +217,8 @@ export function findCatalogProduct(id: string): CatalogProduct | undefined {
 
 export function getProductPrice(product: CatalogProduct, serving?: string): number {
   if (product.prices && serving) {
-    return product.prices[serving as keyof typeof product.prices];
+    const price = product.prices[serving as Serving];
+    if (price !== undefined) return price;
   }
   return product.price;
 }
