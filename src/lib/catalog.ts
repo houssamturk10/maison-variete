@@ -112,7 +112,7 @@ export const CAKE_PRODUCTS: CatalogProduct[] = [
     price: 20,
     prices: {
       "5-6": 20,
-      "8-10": 30
+      "7-8": 30
     },
     hasServing: true,
     addOns: [
