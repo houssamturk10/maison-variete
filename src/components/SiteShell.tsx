@@ -4,6 +4,7 @@ import { Home, Menu, X, Instagram, ArrowLeft } from "lucide-react";
 import { Toaster } from "@/components/ui/sonner";
 import { SelectionButton } from "@/components/SelectionButton";
 import { useSelection } from "@/lib/selection";
+import { SOCIAL, isMobileDevice, openSocial } from "@/lib/social";
 
 function TikTok({ className = "" }: { className?: string }) {
   return (
