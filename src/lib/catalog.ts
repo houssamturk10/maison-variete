@@ -216,7 +216,8 @@ export function findCatalogProduct(id: string): CatalogProduct | undefined {
 
 export function getProductPrice(product: CatalogProduct, serving?: string): number {
   if (product.prices && serving) {
-    return product.prices[serving as keyof typeof product.prices];
+    const price = product.prices[serving as Serving];
+    if (price !== undefined) return price;
   }
   return product.price;
 }
