@@ -100,7 +100,7 @@ export const CAKE_PRODUCTS: CatalogProduct[] = [
     id: "orange-loaf",
     name: "Orange Loaf",
     desc: `A moist orange cake infused with fresh, zesty citrus and topped with a sweet orange glaze.
-8-10 serving`,
+7-8 serving`,
     price: 20,
     addOns: [{ id: "candied-oranges", label: "Candied Oranges", price: 2 }],
     image: "/__l5e/assets-v1/51c22b0a-2c55-4211-a845-8c88a58e23fb/cake-orange-loaf.jpg"
