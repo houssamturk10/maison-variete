@@ -104,7 +104,7 @@ export const CAKE_PRODUCTS: CatalogProduct[] = [
     name: "Orange Loaf",
     desc: `A moist orange cake infused with fresh, zesty citrus and topped with a sweet orange glaze.
 8-10 serving`,
-    price: 15,
+    price: 20,
     addOns: [{ id: "candied-oranges", label: "Candied Oranges", price: 2 }],
     image: "/__l5e/assets-v1/51c22b0a-2c55-4211-a845-8c88a58e23fb/cake-orange-loaf.jpg"
   },
@@ -112,15 +112,15 @@ export const CAKE_PRODUCTS: CatalogProduct[] = [
     id: "strawberry-cream",
     name: "Strawberry & Cream",
     desc: "Layers of fluffy vanilla sponge cake filled with house-made strawberry compote and fresh strawberries.",
-    price: 15,
+    price: 20,
     prices: {
-      "5-6": 15,
-      "8-10": 28
+      "5-6": 20,
+      "8-10": 30
     },
     hasServing: true,
     addOns: [
-      { id: "extra-strawberry-sauce", label: "Extra Strawberry Sauce", price: 0.5 },
-      { id: "fresh-strawberries", label: "Fresh Strawberries", price: 0.5 },
+      { id: "extra-strawberry-sauce", label: "Extra Strawberry Sauce", price: 3 },
+      { id: "fresh-strawberries", label: "Fresh Strawberries", price: 2 },
     ],
     image: "/__l5e/assets-v1/69b26e5d-aae4-4de6-bdcf-62a457856357/cake-strawberry-cream.jpg"
   },
@@ -128,17 +128,17 @@ export const CAKE_PRODUCTS: CatalogProduct[] = [
     id: "triple-chocolate",
     name: "Triple Chocolate",
     desc: "Decadent chocolate cake layers filled with smooth chocolate cream and finished with a rich chocolate ganache.",
-    price: 15,
+    price: 20,
     prices: {
-      "5-6": 15,
-      "8-10": 28
+      "5-6": 20,
+      "8-10": 30
     },
     hasServing: true,
     addOns: [
-      { id: "berry-sauce", label: "Berry Sauce", price: 0.5 },
-      { id: "peanut-butter", label: "Peanut Butter", price: 0.5 },
-      { id: "chocolate-chips", label: "Chocolate Chips", price: 0.5 },
-      { id: "candied-oranges", label: "Candied Oranges", price: 0.5 },
+      { id: "berry-sauce", label: "Berry Sauce", price: 3 },
+      { id: "peanut-butter", label: "Peanut Butter", price: 2 },
+      { id: "chocolate-chips", label: "Chocolate Chips", price: 2 },
+      { id: "candied-oranges", label: "Candied Oranges", price: 2 },
     ],
     image: "/__l5e/assets-v1/58a4dadd-92d5-4c52-986b-c430ce46a3d5/cake-triple-chocolate.jpg"
   },
