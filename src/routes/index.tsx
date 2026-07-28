@@ -165,10 +165,10 @@ const signatures: CatalogProduct[] = [
 ];
 
 const galleryImages = [
-  { src: gallery1, h: "row-span-2" },
-  { src: gallery2, h: "" },
-  { src: gallery3, h: "row-span-2" },
-  { src: gallery4, h: "" },
+  { id: "gallery-1", src: gallery1.url, h: "row-span-2" },
+  { id: "gallery-2", src: gallery2.url, h: "" },
+  { id: "gallery-3", src: gallery3.url, h: "row-span-2" },
+  { id: "gallery-4", src: gallery4.url, h: "" },
 ];
 
 const testimonials = [
