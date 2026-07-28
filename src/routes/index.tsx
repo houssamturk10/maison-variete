@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
-import { SOCIAL, isMobileDevice, openSocial } from "@/lib/social";
+import { SOCIAL } from "@/lib/social";
 import {
   ShoppingBag,
   Heart,
@@ -591,12 +591,6 @@ function Index() {
                 href={SOCIAL.instagram.web}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={(e) => {
-                  if (isMobileDevice()) {
-                    e.preventDefault();
-                    openSocial("instagram");
-                  }
-                }}
                 className="w-10 h-10 rounded-full glass flex items-center justify-center hover:shadow-glow transition-all"
                 aria-label="Instagram"
               >
@@ -606,12 +600,6 @@ function Index() {
                 href={SOCIAL.tiktok.web}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={(e) => {
-                  if (isMobileDevice()) {
-                    e.preventDefault();
-                    openSocial("tiktok");
-                  }
-                }}
                 className="w-10 h-10 rounded-full glass flex items-center justify-center hover:shadow-glow transition-all"
                 aria-label="TikTok"
               >

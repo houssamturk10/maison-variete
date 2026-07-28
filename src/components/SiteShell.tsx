@@ -4,7 +4,7 @@ import { Home, Menu, X, Instagram, ArrowLeft } from "lucide-react";
 import { Toaster } from "@/components/ui/sonner";
 import { SelectionButton } from "@/components/SelectionButton";
 import { useSelection } from "@/lib/selection";
-import { SOCIAL, isMobileDevice, openSocial } from "@/lib/social";
+import { SOCIAL } from "@/lib/social";
 
 function TikTok({ className = "" }: { className?: string }) {
   return (
@@ -136,12 +136,6 @@ export function SiteShell({ children }: { children: ReactNode }) {
                 href={SOCIAL.instagram.web}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={(e) => {
-                  if (isMobileDevice()) {
-                    e.preventDefault();
-                    openSocial("instagram");
-                  }
-                }}
                 className="w-10 h-10 rounded-full glass flex items-center justify-center hover:shadow-glow transition-all"
                 aria-label="Instagram"
               >
@@ -151,12 +145,6 @@ export function SiteShell({ children }: { children: ReactNode }) {
                 href={SOCIAL.tiktok.web}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={(e) => {
-                  if (isMobileDevice()) {
-                    e.preventDefault();
-                    openSocial("tiktok");
-                  }
-                }}
                 className="w-10 h-10 rounded-full glass flex items-center justify-center hover:shadow-glow transition-all"
                 aria-label="TikTok"
               >
