@@ -154,7 +154,7 @@ function ServingModal({ product, onClose }: { product: Product; onClose: () => v
     onClose();
   };
 
-  const options: Serving[] = ["5-6", "7-8"];
+  const options: Serving[] = ["5-6", "8-10"];
 
   return (
     <div
