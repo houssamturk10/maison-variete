@@ -44,7 +44,7 @@ import heroCookies from "@/assets/hero-cookies.jpg";
 import heroDrink from "@/assets/hero-drinks-cafe.jpg.asset.json";
 import aboutImg from "@/assets/about.jpg";
 import gallery1 from "@/assets/gallery-1.jpg.asset.json";
-import gallery2 from "@/assets/gallery-2.jpg.asset.json";
+import gallery2New from "@/assets/gallery-2-new.png.asset.json";
 import gallery3 from "@/assets/gallery-3.jpg.asset.json";
 import gallery4 from "@/assets/gallery-4.jpg.asset.json";
 
@@ -166,7 +166,7 @@ const signatures: CatalogProduct[] = [
 
 const galleryImages = [
   { id: "gallery-1", src: gallery1.url, h: "row-span-2" },
-  { id: "gallery-2", src: gallery2.url, h: "" },
+  { id: "gallery-2", src: gallery2New.url, h: "" },
   { id: "gallery-3", src: gallery3.url, h: "row-span-2" },
   { id: "gallery-4", src: gallery4.url, h: "" },
 ];
@@ -522,7 +522,7 @@ function Index() {
         id="gallery"
         eyebrow="The Gallery"
         title="Moments in Silver"
-        subtitle="From the kitchen, the pour, the plate."
+        subtitle="what you receive from our kitchen"
       >
         <div className="grid grid-cols-2 md:grid-cols-4 auto-rows-[200px] gap-4">
           {galleryImages.map((g, i) => (
