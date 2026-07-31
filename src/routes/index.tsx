@@ -151,14 +151,14 @@ const signatures: CatalogProduct[] = [
     id: "sig-honeycomb-chamomile-cake",
     name: "Honeycomb Chamomile Cake",
     desc: "Almond sponge infused with chamomile, layered with honey white chocolate whipped ganache, and finished with crushed honeycomb.",
-    price: 18, // Default (5-6)
+    price: 22, // Default (5-6)
     prices: {
-      "5-6": 18,
+      "5-6": 22,
       "8-10": 32
     },
     hasServing: true,
     addOns: [
-      { id: "extra-white-choc-ganache", label: "Extra White Chocolate Ganache", price: 0.5 },
+      { id: "extra-white-choc-ganache", label: "Extra White Chocolate Ganache", price: 3 },
     ],
     image: "/__l5e/assets-v1/66a18f34-480a-429f-9d52-b859250a43b3/sig-3.jpg",
   },
