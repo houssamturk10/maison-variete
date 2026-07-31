@@ -84,13 +84,13 @@ export function SelectionProvider({ children }: { children: ReactNode }) {
     'vanilla': 1.2,
     'cinnamon': 1.23,
     'peanut-butter': 1.2,
-    'iced-vanilla-matcha-latte': 1.2,
-    'iced-strawberry-matcha-latte': 1.76,
+    'iced-vanilla-matcha-latte': 1.29,
+    'iced-strawberry-matcha-latte': 1.88,
     'iced-americano': 1.07,
-    'iced-latte': 1,
-    'vanilla-iced-latte': 1,
-    'iced-spanish-latte': 1.26,
-    'cinnamon-roll-latte': 1.71,
+    'iced-latte': 1.13,
+    'vanilla-iced-latte': 1.14,
+    'iced-spanish-latte': 1.32,
+    'cinnamon-roll-latte': 1.61,
     'sig-birthday-cake-cookie': 1.44,
     'sig-rocky-road-cookie': 1.25,
   });
@@ -98,13 +98,13 @@ export function SelectionProvider({ children }: { children: ReactNode }) {
     Record<string, { x: number; y: number }>
   >({
     'cinnamon-roll-latte': { x: 49.11, y: 63.79 },
-    'iced-americano': { x: 49.44, y: 57.69 },
-    'iced-latte': { x: 51.84, y: 55.28 },
-    'iced-spanish-latte': { x: 47.57, y: 91.38 },
-    'iced-strawberry-matcha-latte': { x: 49.58, y: 73.77 },
-    'iced-vanilla-matcha-latte': { x: 47.61, y: 47.3 },
+    'iced-americano': { x: 65.47, y: 67.27 },
+    'iced-latte': { x: 50.74, y: 50.78 },
+    'iced-spanish-latte': { x: 42.39, y: 100 },
+    'iced-strawberry-matcha-latte': { x: 49.09, y: 75.46 },
+    'iced-vanilla-matcha-latte': { x: 46.43, y: 48.31 },
     'sig-birthday-cake-cookie': { x: 51.58, y: 48.99 },
-    'vanilla-iced-latte': { x: 51.29, y: 64.9 },
+    'vanilla-iced-latte': { x: 51.28, y: 66.60 },
   });
 
   const [savedRotate, setSavedRotate] = useState<Record<string, number>>({});
