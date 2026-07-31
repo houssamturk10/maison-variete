@@ -54,6 +54,7 @@ export function AddOnsModal({
       chosen.length
         ? `${product.name} added — ${chosen.map((c) => c.label).join(", ")}`
         : `${product.name} added`,
+      { duration: 1500 },
     );
     onClose();
   };
