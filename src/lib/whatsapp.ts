@@ -1,6 +1,6 @@
 import type { SelectionItem } from "@/lib/selection";
 
-export const WHATSAPP_NUMBER = "96181402612";
+export const WHATSAPP_NUMBER = "96176979751";
 
 const DIVIDER = "--------------------------------";
 
