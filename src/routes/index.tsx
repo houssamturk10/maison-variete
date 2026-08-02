@@ -73,8 +73,8 @@ export const Route = createFileRoute("/")({
         content:
           "Maison Varietes is a luxury artisan house of gourmet cookies and specialty beverages, crafted with care for the discerning palate.",
       },
-      { property: "og:title", content: "Maison Varietes — Luxury Cookies & Beverages" },
-      { property: "og:description", content: "Gourmet cookies and specialty drinks, crafted by hand." },
+      { property: "og:title", content: "Maison Varietes — Luxury Cookies & Specialty Beverages" },
+      { property: "og:description", content: "Maison Varietes is a luxury artisan house of gourmet cookies and specialty beverages, crafted with care for the discerning palate." },
     ],
   }),
   component: Index,
