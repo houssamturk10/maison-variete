@@ -41,12 +41,12 @@ import {
 } from "@/lib/catalog";
 
 import heroCookies from "@/assets/hero-cookies.jpg";
-import heroDrink from "@/assets/hero-drinks-cafe.jpg.asset.json";
+const heroDrink = { url: "/assets/hero-drinks-cafe.jpg" };
 import aboutImg from "@/assets/about.jpg";
-import gallery1 from "@/assets/gallery-1.jpg.asset.json";
-import gallery2New from "@/assets/gallery-2-new.png.asset.json";
-import gallery3 from "@/assets/gallery-3.jpg.asset.json";
-import gallery4 from "@/assets/gallery-4.jpg.asset.json";
+const gallery1 = { url: "/assets/gallery-1.jpg" };
+const gallery2New = { url: "/assets/gallery-2-new.png" };
+const gallery3 = { url: "/assets/gallery-3.jpg" };
+const gallery4 = { url: "/assets/gallery-4.jpg" };
 
 function smoothScrollTo(id: string, offset = 80, duration = 1000) {
   const el = document.getElementById(id);
@@ -116,7 +116,7 @@ const specials: CatalogProduct[] = SPECIAL_ITEMS
         name: "Triple Chocolate cake", 
         price: 10, 
         desc, 
-        image: "/__l5e/assets-v1/081bd160-58b6-4afb-b87d-56bf5466c574/special-1.png",
+        image: "/assets/special-1.png",
         hasServing: false,
         addOns: [
           { id: "birthday-sprinkles", label: "birthday sprinkles", price: 0.25 }
@@ -137,7 +137,7 @@ const signatures: CatalogProduct[] = [
       { id: "extra-sprinkles", label: "Extra Sprinkles", price: 0.5 },
       { id: "extra-white-choc", label: "Extra White Chocolate Chunks", price: 0.5 },
     ],
-    image: "/__l5e/assets-v1/91e0a355-dda1-43e0-8c8c-a9fe886d045a/sig-birthday-cake-cookie.png",
+    image: "/assets/sig-birthday-cake-cookie.png",
   },
   {
     id: "sig-rocky-road-cookie",
@@ -145,7 +145,7 @@ const signatures: CatalogProduct[] = [
     desc: "A soft, chewy cookie packed with rich chocolate chunks, jelly bears, marshmallows, and crunchy salted pretzels for the ultimate sweet-and-salty bite.",
     price: 4.0,
     addOns: [{ id: "sea-salt", label: "Sea Salt", price: 0 }],
-    image: "/__l5e/assets-v1/2d473456-e0ce-4893-b507-2938ab9af2e9/sig-2.jpg",
+    image: "/assets/sig-2.jpg",
   },
   {
     id: "sig-honeycomb-chamomile-cake",
@@ -160,7 +160,7 @@ const signatures: CatalogProduct[] = [
     addOns: [
       { id: "extra-white-choc-ganache", label: "Extra White Chocolate Ganache", price: 3 },
     ],
-    image: "/__l5e/assets-v1/66a18f34-480a-429f-9d52-b859250a43b3/sig-3.jpg",
+    image: "/assets/sig-3.jpg",
   },
 ];
 
