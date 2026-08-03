@@ -67,13 +67,13 @@ function smoothScrollTo(id: string, offset = 80, duration = 1000) {
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Maison Varietes — Luxury Cookies & Specialty Beverages" },
+      { title: "Maison Varietes — speciality Cookies , cakes and beverages" },
       {
         name: "description",
         content:
           "Maison Varietes is a luxury artisan house of gourmet cookies and specialty beverages, crafted with care for the discerning palate.",
       },
-      { property: "og:title", content: "Maison Varietes — Luxury Cookies & Specialty Beverages" },
+      { property: "og:title", content: "Maison Varietes — speciality Cookies , cakes and beverages" },
       { property: "og:description", content: "Maison Varietes is a luxury artisan house of gourmet cookies and specialty beverages, crafted with care for the discerning palate." },
     ],
   }),
