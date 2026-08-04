@@ -488,7 +488,7 @@ function Index() {
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
           {[
             { name: "Cookies", desc: "Soft and chewy, with crispy edges.", icon: Cookie, to: "/cookies" },
-            { name: "Cakes", desc: "Moisy, fluffy layers with the perfect balance of textures.", icon: Cake, to: "/cakes" },
+            { name: "Cakes", desc: "Moist, fluffy layers with the perfect balance of textures.", icon: Cake, to: "/cakes" },
             { name: "Coffee", desc: "Your daily cup of energy, served just the way you like it.", icon: Coffee, to: "/coffee" },
             { name: "Matcha", desc: "Rich, creamy, and smooth—paired with your favorite flavors.", icon: Leaf, to: "/matcha" },
           ].map((c) => {
