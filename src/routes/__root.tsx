@@ -14,6 +14,7 @@ import { reportLovableError } from "../lib/lovable-error-reporting";
 import { SelectionProvider } from "@/lib/selection";
 import { SelectionDrawer } from "@/components/SelectionButton";
 import { PhotoEditor } from "@/components/PhotoEditor";
+import { Analytics } from "@vercel/analytics/react";
 
 function NotFoundComponent() {
   return (
