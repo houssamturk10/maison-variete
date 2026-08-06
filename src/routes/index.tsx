@@ -699,7 +699,12 @@ function ProductCard({
           <h3 className="font-serif text-2xl">{product.name}</h3>
           <span className="font-serif text-xl">${product.price}</span>
         </div>
-        <p className="text-sm text-muted-foreground mb-5 leading-relaxed">{product.desc}</p>
+        <p className="text-sm text-muted-foreground leading-relaxed">{product.desc}</p>
+        {product.preorder && (
+          <p className="font-serif text-xs uppercase tracking-[0.25em] text-foreground mt-2 mb-5">
+            {product.preorder}
+          </p>
+        )}
         <div className="mt-auto flex gap-2 flex-nowrap items-stretch">
           <button
             onClick={onAdd}
@@ -779,7 +784,12 @@ function BestSellerCard({
           <h3 className="font-serif text-2xl">{product.name}</h3>
           <span className="font-serif text-xl">${displayPrice.toFixed(2)}</span>
         </div>
-        <p className="text-sm text-muted-foreground mb-5 leading-relaxed">{product.desc}</p>
+        <p className="text-sm text-muted-foreground leading-relaxed">{product.desc}</p>
+        {product.preorder && (
+          <p className="font-serif text-xs uppercase tracking-[0.25em] text-foreground mt-2 mb-5">
+            {product.preorder}
+          </p>
+        )}
         <div className="mt-auto flex gap-2 flex-nowrap items-stretch">
           <button
             onClick={onAdd}
@@ -862,7 +872,12 @@ function SpecialCard({
           <h3 className="font-serif text-2xl">{product.name}</h3>
           <span className="font-serif text-xl">${displayPrice.toFixed(2)}</span>
         </div>
-        <p className="text-sm text-muted-foreground mb-5 leading-relaxed">{product.desc}</p>
+        <p className="text-sm text-muted-foreground leading-relaxed">{product.desc}</p>
+        {product.preorder && (
+          <p className="font-serif text-xs uppercase tracking-[0.25em] text-foreground mt-2 mb-5">
+            {product.preorder}
+          </p>
+        )}
         {product.id === "triple-chocolate" && (
           <p className="text-sm text-muted-foreground font-medium mb-5">serves 1-2</p>
         )}
