@@ -4,6 +4,7 @@ export type CatalogProduct = {
   id: string;
   name: string;
   desc: string;
+  preorder?: string;
   price: number;
   prices?: Partial<Record<Serving, number>>;
   addOns: AddOn[];
@@ -100,7 +101,8 @@ export const CAKE_PRODUCTS: CatalogProduct[] = [
     id: "orange-loaf",
     name: "Orange Loaf",
     desc: `A moist orange cake infused with fresh, zesty citrus and topped with a sweet orange glaze.
-7-8 serving — preorder 1 day before`,
+7-8 serving`,
+    preorder: "Preorder 1 day before",
     price: 20,
     addOns: [{ id: "candied-oranges", label: "Candied Oranges", price: 2 }],
     image: "/assets/cake-orange-loaf.jpg"
@@ -108,7 +110,8 @@ export const CAKE_PRODUCTS: CatalogProduct[] = [
   {
     id: "strawberry-cream",
     name: "Strawberry & Cream",
-    desc: "Layers of fluffy vanilla sponge cake filled with house-made strawberry compote and fresh strawberries. Preorder 2 days before.",
+    desc: "Layers of fluffy vanilla sponge cake filled with house-made strawberry compote and fresh strawberries.",
+    preorder: "Preorder 2 days before",
     price: 20,
     prices: {
       "5-6": 20,
@@ -124,7 +127,8 @@ export const CAKE_PRODUCTS: CatalogProduct[] = [
   {
     id: "triple-chocolate",
     name: "Triple Chocolate",
-    desc: "Decadent chocolate cake layers filled with smooth chocolate cream and finished with a rich chocolate ganache. Preorder 2 days before.",
+    desc: "Decadent chocolate cake layers filled with smooth chocolate cream and finished with a rich chocolate ganache.",
+    preorder: "Preorder 2 days before",
     price: 20,
     prices: {
       "5-6": 20,
@@ -230,7 +234,7 @@ export const BEST_SELLER_IDS = [
 ] as const;
 
 /** Specials override the catalog description with a curated, marketing-forward copy. */
-export type SpecialItem = { id: string; desc: string };
+export type SpecialItem = { id: string; desc: string; preorder?: string };
 export const SPECIAL_ITEMS: SpecialItem[] = [
   {
     id: "chocolate-chunks",
@@ -238,7 +242,8 @@ export const SPECIAL_ITEMS: SpecialItem[] = [
   },
   {
     id: "triple-chocolate",
-    desc: "A mini layered cake, packed with rich cream and soft sponge. Comes ready to enjoy with a printed personalized picture, a candle, matches, and a bamboo fork! Preorder 1 day before.",
+    desc: "A mini layered cake, packed with rich cream and soft sponge. Comes ready to enjoy with a printed personalized picture, a candle, matches, and a bamboo fork!",
+    preorder: "Preorder 1 day before",
   },
   {
     id: "cinnamon-roll-latte",

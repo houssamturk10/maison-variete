@@ -103,6 +103,11 @@ export function AddOnsModal({
           <p className="text-sm text-[#1F1F1F]/60 mt-2 leading-relaxed">
             {product.desc}
           </p>
+          {product.preorder && (
+            <p className="font-serif text-[10px] uppercase tracking-[0.25em] text-[#1F1F1F] mt-2">
+              {product.preorder}
+            </p>
+          )}
         </div>
 
         <div className="flex flex-wrap gap-2 mb-7">

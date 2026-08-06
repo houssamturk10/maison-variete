@@ -334,7 +334,12 @@ function CakesPage() {
                       <h3 className="font-serif text-2xl">{p.name}</h3>
                       <span className="font-serif text-xl">${displayPrice.toFixed(2)}</span>
                     </div>
-                    <p className="text-sm text-muted-foreground mb-5 leading-relaxed whitespace-pre-line">{p.desc}</p>
+                    <p className="text-sm text-muted-foreground leading-relaxed whitespace-pre-line">{p.desc}</p>
+                    {p.preorder && (
+                      <p className="font-serif text-xs uppercase tracking-[0.25em] text-foreground mt-2 mb-5">
+                        {p.preorder}
+                      </p>
+                    )}
                     <div className="flex flex-col gap-2">
                       <div className="flex gap-2 flex-nowrap items-stretch">
                         <button

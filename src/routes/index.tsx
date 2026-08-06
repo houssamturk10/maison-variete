@@ -106,7 +106,7 @@ const bestSellers: CatalogProduct[] = BEST_SELLER_IDS
   .filter((p): p is CatalogProduct => Boolean(p));
 
 const specials: CatalogProduct[] = SPECIAL_ITEMS
-  .map(({ id, desc }) => {
+  .map(({ id, desc, preorder }) => {
     const p = findCatalogProduct(id);
     if (!p) return undefined;
     // Override triple-chocolate for specials
@@ -116,6 +116,7 @@ const specials: CatalogProduct[] = SPECIAL_ITEMS
         name: "Triple Chocolate cake", 
         price: 10, 
         desc, 
+        ...(preorder ? { preorder } : {}),
         image: "/assets/special-1.png",
         hasServing: false,
         addOns: [
@@ -123,7 +124,7 @@ const specials: CatalogProduct[] = SPECIAL_ITEMS
         ]
       };
     }
-    return { ...p, desc };
+    return { ...p, desc, ...(preorder ? { preorder } : {}) };
   })
   .filter((p): p is CatalogProduct => Boolean(p));
 
@@ -150,7 +151,8 @@ const signatures: CatalogProduct[] = [
   {
     id: "sig-honeycomb-chamomile-cake",
     name: "Honeycomb Chamomile Cake",
-    desc: "Almond sponge infused with chamomile, layered with honey white chocolate whipped ganache, and finished with crushed honeycomb. Preorder 2 days before.",
+    desc: "Almond sponge infused with chamomile, layered with honey white chocolate whipped ganache, and finished with crushed honeycomb.",
+    preorder: "Preorder 2 days before",
     price: 22, // Default (5-6)
     prices: {
       "5-6": 22,
@@ -777,7 +779,12 @@ function BestSellerCard({
           <h3 className="font-serif text-2xl">{product.name}</h3>
           <span className="font-serif text-xl">${displayPrice.toFixed(2)}</span>
         </div>
-        <p className="text-sm text-muted-foreground mb-5 leading-relaxed">{product.desc}</p>
+        <p className="text-sm text-muted-foreground leading-relaxed">{product.desc}</p>
+        {product.preorder && (
+          <p className="font-serif text-xs uppercase tracking-[0.25em] text-foreground mt-2 mb-5">
+            {product.preorder}
+          </p>
+        )}
         <div className="mt-auto flex gap-2 flex-nowrap items-stretch">
           <button
             onClick={onAdd}
@@ -860,7 +867,12 @@ function SpecialCard({
           <h3 className="font-serif text-2xl">{product.name}</h3>
           <span className="font-serif text-xl">${displayPrice.toFixed(2)}</span>
         </div>
-        <p className="text-sm text-muted-foreground mb-5 leading-relaxed">{product.desc}</p>
+        <p className="text-sm text-muted-foreground leading-relaxed">{product.desc}</p>
+        {product.preorder && (
+          <p className="font-serif text-xs uppercase tracking-[0.25em] text-foreground mt-2 mb-5">
+            {product.preorder}
+          </p>
+        )}
         {product.id === "triple-chocolate" && (
           <p className="text-sm text-muted-foreground font-medium mb-5">serves 1-2</p>
         )}
