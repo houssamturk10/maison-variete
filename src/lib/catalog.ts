@@ -238,7 +238,7 @@ export const SPECIAL_ITEMS: SpecialItem[] = [
   },
   {
     id: "triple-chocolate",
-    desc: "A mini layered cake, packed with rich cream and soft sponge. Comes ready to enjoy with a printed personalized picture, a candle, matches, and a bamboo fork!",
+    desc: "A mini layered cake, packed with rich cream and soft sponge. Comes ready to enjoy with a printed personalized picture, a candle, matches, and a bamboo fork! Preorder 1 day before.",
   },
   {
     id: "cinnamon-roll-latte",
