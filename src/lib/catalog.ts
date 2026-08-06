@@ -101,7 +101,8 @@ export const CAKE_PRODUCTS: CatalogProduct[] = [
     id: "orange-loaf",
     name: "Orange Loaf",
     desc: `A moist orange cake infused with fresh, zesty citrus and topped with a sweet orange glaze.
-7-8 serving — preorder 1 day before`,
+7-8 serving`,
+    preorder: "Preorder 1 day before",
     price: 20,
     addOns: [{ id: "candied-oranges", label: "Candied Oranges", price: 2 }],
     image: "/assets/cake-orange-loaf.jpg"
@@ -109,7 +110,8 @@ export const CAKE_PRODUCTS: CatalogProduct[] = [
   {
     id: "strawberry-cream",
     name: "Strawberry & Cream",
-    desc: "Layers of fluffy vanilla sponge cake filled with house-made strawberry compote and fresh strawberries. Preorder 2 days before.",
+    desc: "Layers of fluffy vanilla sponge cake filled with house-made strawberry compote and fresh strawberries.",
+    preorder: "Preorder 2 days before",
     price: 20,
     prices: {
       "5-6": 20,
@@ -125,7 +127,8 @@ export const CAKE_PRODUCTS: CatalogProduct[] = [
   {
     id: "triple-chocolate",
     name: "Triple Chocolate",
-    desc: "Decadent chocolate cake layers filled with smooth chocolate cream and finished with a rich chocolate ganache. Preorder 2 days before.",
+    desc: "Decadent chocolate cake layers filled with smooth chocolate cream and finished with a rich chocolate ganache.",
+    preorder: "Preorder 2 days before",
     price: 20,
     prices: {
       "5-6": 20,
