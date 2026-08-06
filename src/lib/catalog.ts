@@ -234,7 +234,7 @@ export const BEST_SELLER_IDS = [
 ] as const;
 
 /** Specials override the catalog description with a curated, marketing-forward copy. */
-export type SpecialItem = { id: string; desc: string };
+export type SpecialItem = { id: string; desc: string; preorder?: string };
 export const SPECIAL_ITEMS: SpecialItem[] = [
   {
     id: "chocolate-chunks",
@@ -242,7 +242,8 @@ export const SPECIAL_ITEMS: SpecialItem[] = [
   },
   {
     id: "triple-chocolate",
-    desc: "A mini layered cake, packed with rich cream and soft sponge. Comes ready to enjoy with a printed personalized picture, a candle, matches, and a bamboo fork! Preorder 1 day before.",
+    desc: "A mini layered cake, packed with rich cream and soft sponge. Comes ready to enjoy with a printed personalized picture, a candle, matches, and a bamboo fork!",
+    preorder: "Preorder 1 day before",
   },
   {
     id: "cinnamon-roll-latte",
