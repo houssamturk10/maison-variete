@@ -106,7 +106,7 @@ const bestSellers: CatalogProduct[] = BEST_SELLER_IDS
   .filter((p): p is CatalogProduct => Boolean(p));
 
 const specials: CatalogProduct[] = SPECIAL_ITEMS
-  .map(({ id, desc }) => {
+  .map(({ id, desc, preorder }) => {
     const p = findCatalogProduct(id);
     if (!p) return undefined;
     // Override triple-chocolate for specials
@@ -116,6 +116,7 @@ const specials: CatalogProduct[] = SPECIAL_ITEMS
         name: "Triple Chocolate cake", 
         price: 10, 
         desc, 
+        preorder,
         image: "/assets/special-1.png",
         hasServing: false,
         addOns: [
@@ -123,7 +124,7 @@ const specials: CatalogProduct[] = SPECIAL_ITEMS
         ]
       };
     }
-    return { ...p, desc };
+    return { ...p, desc, preorder };
   })
   .filter((p): p is CatalogProduct => Boolean(p));
 
