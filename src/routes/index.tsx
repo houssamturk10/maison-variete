@@ -699,12 +699,7 @@ function ProductCard({
           <h3 className="font-serif text-2xl">{product.name}</h3>
           <span className="font-serif text-xl">${product.price}</span>
         </div>
-        <p className="text-sm text-muted-foreground leading-relaxed">{product.desc}</p>
-        {product.preorder && (
-          <p className="font-serif text-xs uppercase tracking-[0.25em] text-foreground mt-2 mb-5">
-            {product.preorder}
-          </p>
-        )}
+        <p className="text-sm text-muted-foreground mb-5 leading-relaxed">{product.desc}</p>
         <div className="mt-auto flex gap-2 flex-nowrap items-stretch">
           <button
             onClick={onAdd}
