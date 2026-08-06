@@ -4,6 +4,7 @@ export type CatalogProduct = {
   id: string;
   name: string;
   desc: string;
+  preorder?: string;
   price: number;
   prices?: Partial<Record<Serving, number>>;
   addOns: AddOn[];
