@@ -116,7 +116,7 @@ const specials: CatalogProduct[] = SPECIAL_ITEMS
         name: "Triple Chocolate cake", 
         price: 10, 
         desc, 
-        preorder,
+        ...(preorder ? { preorder } : {}),
         image: "/assets/special-1.png",
         hasServing: false,
         addOns: [
@@ -124,7 +124,7 @@ const specials: CatalogProduct[] = SPECIAL_ITEMS
         ]
       };
     }
-    return { ...p, desc, preorder };
+    return { ...p, desc, ...(preorder ? { preorder } : {}) };
   })
   .filter((p): p is CatalogProduct => Boolean(p));
 
