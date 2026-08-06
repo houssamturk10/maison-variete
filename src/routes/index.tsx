@@ -150,7 +150,8 @@ const signatures: CatalogProduct[] = [
   {
     id: "sig-honeycomb-chamomile-cake",
     name: "Honeycomb Chamomile Cake",
-    desc: "Almond sponge infused with chamomile, layered with honey white chocolate whipped ganache, and finished with crushed honeycomb. Preorder 2 days before.",
+    desc: "Almond sponge infused with chamomile, layered with honey white chocolate whipped ganache, and finished with crushed honeycomb.",
+    preorder: "Preorder 2 days before",
     price: 22, // Default (5-6)
     prices: {
       "5-6": 22,
