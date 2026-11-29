@@ -171,12 +171,12 @@
   top: 0;
   border-radius: 9999px;
   background: oklch(1 0 0);
-  box-shadow: 0 0 3px oklch(1 0 0 / 0.7);
+  box-shadow: 0 0 2px oklch(0.45 0.05 240 / 0.45), 0 0 6px oklch(1 0 0 / 0.9);
   animation-name: snowfall;
   animation-timing-function: linear;
   animation-iteration-count: infinite;
   will-change: transform;
 }
 @media (prefers-reduced-motion: reduce) {
-  .snowfall { display: none; }
+  .snowflake { animation-duration: 30s !important; }
 }

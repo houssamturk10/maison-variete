@@ -1,9 +1,9 @@
-const FLAKES = Array.from({ length: 18 }, (_, i) => {
+const FLAKES = Array.from({ length: 30 }, (_, i) => {
   const r = (n: number) => ((Math.sin((i + 1) * n) + 1) / 2);
   return {
     left: `${Math.round(r(12.9898) * 100)}%`,
-    size: 2 + Math.round(r(78.233) * 3),
-    opacity: 0.45 + r(37.719) * 0.45,
+    size: 3 + Math.round(r(78.233) * 4),
+    opacity: 0.75 + r(37.719) * 0.25,
     duration: 9 + r(4.123) * 9,
     delay: -r(93.989) * 18,
     drift: Math.round((r(23.14) - 0.5) * 24),
