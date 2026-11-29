@@ -1,14 +1,25 @@
-/** Penguin-face icon for the Seasonal Items category (white face, dark eyes, orange beak). */
+/**
+ * Penguin-face icon for the Seasonal Items category.
+ * Two rounded white lobes over a wide rounded body, with the eyes and beak
+ * cut out in the tile's brown (#4A3428) so they read as negative space.
+ */
 export function PenguinIcon({ className = "" }: { className?: string }) {
   return (
     <svg viewBox="0 0 64 64" className={className} aria-hidden="true">
+      {/* white silhouette: two lobes + rounded body */}
+      <ellipse cx="21" cy="25" rx="10" ry="13" fill="#FFFFFF" />
+      <ellipse cx="43" cy="25" rx="10" ry="13" fill="#FFFFFF" />
+      <ellipse cx="32" cy="40" rx="23" ry="11" fill="#FFFFFF" />
+
+      {/* beak, cut out of the body */}
       <path
-        fill="#FFFFFF"
-        d="M10 26c0-9 4-15 11-15 6 0 9 4 11 9 2-5 5-9 11-9 7 0 11 6 11 15 0 14-10 24-22 24S10 40 10 26Z"
+        fill="#4A3428"
+        d="M25.5 26q6.5 3.5 13 0 2 4 1 8-2.5 5.5-7.5 5.5T24.5 34q-1-4 1-8Z"
       />
-      <circle cx="21" cy="30" r="3.2" fill="#3B2A22" />
-      <circle cx="43" cy="30" r="3.2" fill="#3B2A22" />
-      <path fill="#E8913A" d="M27 35h10c0 3-2.4 5-5 5s-5-2-5-5Z" />
+
+      {/* eyes */}
+      <circle cx="21" cy="32" r="2.7" fill="#4A3428" />
+      <circle cx="43" cy="32" r="2.7" fill="#4A3428" />
     </svg>
   );
 }

@@ -494,7 +494,7 @@ function Index() {
             { name: "Cakes", desc: "Moist, fluffy layers with the perfect balance of textures.", icon: Cake, to: "/cakes" },
             { name: "Coffee", desc: "Your daily cup of energy, served just the way you like it.", icon: Coffee, to: "/coffee" },
             { name: "Matcha", desc: "Rich, creamy, and smooth—paired with your favorite flavors.", icon: Leaf, to: "/matcha" },
-            { name: "Seasonal Items", desc: "Our rotating collection of seasonal specials. Catch these limited-time items before the menu changes.", icon: PenguinIcon, to: "/seasonal" },
+            { name: "Seasonal Items", desc: "Our rotating collection of seasonal specials. ", icon: PenguinIcon, to: "/seasonal" },
           ].map((c) => {
             const Icon = c.icon;
             const seasonal = c.to === "/seasonal";

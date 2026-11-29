@@ -7,7 +7,7 @@ export const Route = createFileRoute("/seasonal")({
   head: () => ({
     meta: [
       { title: "Seasonal Items — Maison Variétés" },
-      { name: "description", content: "Our rotating collection of seasonal specials. Catch these limited-time items before the menu changes." },
+      { name: "description", content: "Our rotating collection of seasonal specials." },
     ],
   }),
   component: SeasonalPage,
@@ -42,7 +42,7 @@ function SeasonalPage() {
               </span>
             </div>
             <p className="text-muted-foreground text-base leading-relaxed">
-              Our rotating collection of seasonal specials. Catch these limited-time items before the menu changes.
+              Our rotating collection of seasonal specials.
             </p>
           </div>
 
