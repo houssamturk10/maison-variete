@@ -161,3 +161,22 @@
   background-size: 200% 100%;
   animation: shimmer 3s linear infinite;
 }
+
+@keyframes snowfall {
+  from { transform: translate3d(0, -12px, 0); }
+  to { transform: translate3d(var(--drift, 0px), 340px, 0); }
+}
+.snowflake {
+  position: absolute;
+  top: 0;
+  border-radius: 9999px;
+  background: oklch(1 0 0);
+  box-shadow: 0 0 3px oklch(1 0 0 / 0.7);
+  animation-name: snowfall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform;
+}
+@media (prefers-reduced-motion: reduce) {
+  .snowfall { display: none; }
+}

@@ -6,7 +6,7 @@ import { PenguinIcon } from "@/components/PenguinIcon";
 export const Route = createFileRoute("/seasonal")({
   head: () => ({
     meta: [
-      { title: "Seasonal Items — Maison Variétés" },
+      { title: "Winter Items — Maison Variétés" },
       { name: "description", content: "Our rotating collection of seasonal specials." },
     ],
   }),
@@ -36,13 +36,13 @@ function SeasonalPage() {
               <span className="w-14 h-14 rounded-full flex items-center justify-center shadow-soft overflow-hidden" style={{ background: "#40312A" }}>
                 <PenguinIcon className="w-full h-full object-contain" />
               </span>
-              <h1 className="font-serif text-5xl md:text-6xl leading-tight text-[#4A3428]">Seasonal Items</h1>
+              <h1 className="font-serif text-5xl md:text-6xl leading-tight text-[#4A3428]">Winter Items</h1>
               <span className="w-14 h-14 rounded-full flex items-center justify-center shadow-soft overflow-hidden" style={{ background: "#40312A" }}>
                 <PenguinIcon className="w-full h-full object-contain" />
               </span>
             </div>
             <p className="text-muted-foreground text-base leading-relaxed">
-              Our rotating collection of seasonal specials.
+              Catch these limited-time items before the menu changes.
             </p>
           </div>
 

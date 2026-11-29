@@ -1,3 +1,4 @@
+import { Snowfall } from "@/components/Snowfall";
 import { PenguinIcon } from "@/components/PenguinIcon";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
@@ -494,7 +495,7 @@ function Index() {
             { name: "Cakes", desc: "Moist, fluffy layers with the perfect balance of textures.", icon: Cake, to: "/cakes" },
             { name: "Coffee", desc: "Your daily cup of energy, served just the way you like it.", icon: Coffee, to: "/coffee" },
             { name: "Matcha", desc: "Rich, creamy, and smooth—paired with your favorite flavors.", icon: Leaf, to: "/matcha" },
-            { name: "Seasonal Items", desc: "Our rotating collection of seasonal specials. ", icon: PenguinIcon, to: "/seasonal" },
+            { name: "Winter Items", desc: "Our rotating collection of seasonal specials. ", icon: PenguinIcon, to: "/seasonal" },
           ].map((c) => {
             const Icon = c.icon;
             const seasonal = c.to === "/seasonal";
@@ -505,14 +506,15 @@ function Index() {
                 className={`group relative rounded-3xl overflow-hidden shadow-soft hover:shadow-luxury transition-all duration-500 hover:-translate-y-2 p-6 flex flex-col items-start gap-4 ${seasonal ? "" : "glass"}`}
                 style={seasonal ? { background: "#D3E2EE", border: "1px solid rgba(74, 52, 40, 0.12)" } : undefined}
               >
-                <div className="w-14 h-14 rounded-2xl flex items-center justify-center overflow-hidden" style={{ background: seasonal ? "#40312A" : "#BDBA93" }}>
+                {seasonal && <Snowfall />}
+                <div className="relative z-10 w-14 h-14 rounded-2xl flex items-center justify-center overflow-hidden" style={{ background: seasonal ? "#40312A" : "#BDBA93" }}>
                   <Icon className={seasonal ? "w-full h-full object-contain" : "w-6 h-6 text-[#1F1F1F]"} />
                 </div>
-                <div>
+                <div className="relative z-10">
                   <h3 className={`font-serif text-2xl mb-1 ${seasonal ? "text-[#4A3428]" : ""}`}>{c.name}</h3>
                   <p className={`text-sm leading-relaxed ${seasonal ? "text-[#4A3428]/80" : "text-muted-foreground"}`}>{c.desc}</p>
                 </div>
-                <span className={`mt-auto text-xs tracking-[0.2em] uppercase inline-flex ${seasonal ? "text-[#4A3428]" : "text-foreground/70"} items-center gap-1 group-hover:gap-2 transition-all`}>
+                <span className={`relative z-10 mt-auto text-xs tracking-[0.2em] uppercase inline-flex ${seasonal ? "text-[#4A3428]" : "text-foreground/70"} items-center gap-1 group-hover:gap-2 transition-all`}>
                   Explore <ArrowRight className="w-3 h-3" />
                 </span>
               </Link>
