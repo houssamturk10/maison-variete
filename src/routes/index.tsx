@@ -505,8 +505,8 @@ function Index() {
                 className={`group relative rounded-3xl overflow-hidden shadow-soft hover:shadow-luxury transition-all duration-500 hover:-translate-y-2 p-6 flex flex-col items-start gap-4 ${seasonal ? "" : "glass"}`}
                 style={seasonal ? { background: "#D3E2EE", border: "1px solid rgba(74, 52, 40, 0.12)" } : undefined}
               >
-                <div className="w-14 h-14 rounded-2xl flex items-center justify-center" style={{ background: seasonal ? "#4A3428" : "#BDBA93" }}>
-                  <Icon className={seasonal ? "w-9 h-9" : "w-6 h-6 text-[#1F1F1F]"} />
+                <div className="w-14 h-14 rounded-2xl flex items-center justify-center overflow-hidden" style={{ background: seasonal ? "#40312A" : "#BDBA93" }}>
+                  <Icon className={seasonal ? "w-full h-full object-contain" : "w-6 h-6 text-[#1F1F1F]"} />
                 </div>
                 <div>
                   <h3 className={`font-serif text-2xl mb-1 ${seasonal ? "text-[#4A3428]" : ""}`}>{c.name}</h3>

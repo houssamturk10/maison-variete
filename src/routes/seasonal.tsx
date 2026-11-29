@@ -33,12 +33,12 @@ function SeasonalPage() {
         <div className="mx-auto max-w-7xl">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <div className="flex items-center justify-center gap-5 mb-4">
-              <span className="w-14 h-14 rounded-full flex items-center justify-center shadow-soft" style={{ background: "#4A3428" }}>
-                <PenguinIcon className="w-9 h-9" />
+              <span className="w-14 h-14 rounded-full flex items-center justify-center shadow-soft overflow-hidden" style={{ background: "#40312A" }}>
+                <PenguinIcon className="w-full h-full object-contain" />
               </span>
               <h1 className="font-serif text-5xl md:text-6xl leading-tight text-[#4A3428]">Seasonal Items</h1>
-              <span className="w-14 h-14 rounded-full flex items-center justify-center shadow-soft" style={{ background: "#4A3428" }}>
-                <PenguinIcon className="w-9 h-9" />
+              <span className="w-14 h-14 rounded-full flex items-center justify-center shadow-soft overflow-hidden" style={{ background: "#40312A" }}>
+                <PenguinIcon className="w-full h-full object-contain" />
               </span>
             </div>
             <p className="text-muted-foreground text-base leading-relaxed">
