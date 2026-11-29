@@ -36,6 +36,8 @@
   --color-pearl: var(--pearl);
   --color-platinum: var(--platinum);
   --color-silver: var(--silver);
+  --color-winter-background: var(--winter-background);
+  --color-winter-foreground: var(--winter-foreground);
 
   --font-serif: "Cormorant Garamond", "Playfair Display", Georgia, serif;
   --font-sans: "Inter", system-ui, sans-serif;
@@ -77,6 +79,8 @@
   --pearl: oklch(0.97 0.005 90);
   --platinum: oklch(0.85 0.005 250);
   --silver: oklch(0.78 0.004 260);
+  --winter-background: #D3E2EE;
+  --winter-foreground: #4A3428;
 
   --gradient-luxury: linear-gradient(135deg, oklch(0.97 0.005 90) 0%, oklch(0.88 0.04 85) 50%, oklch(0.82 0.005 260) 100%);
   --gradient-silver: linear-gradient(135deg, oklch(0.92 0.004 260), oklch(0.78 0.005 260));
@@ -164,8 +168,9 @@
 
 @keyframes snowfall {
   from { transform: translate3d(0, -12px, 0); }
-  to { transform: translate3d(var(--drift, 0px), 340px, 0); }
+  to { transform: translate3d(var(--drift, 0px), var(--snowfall-distance, 340px), 0); }
 }
+.winter-page-background { --snowfall-distance: 100dvh; }
 .snowflake {
   position: absolute;
   top: 0;

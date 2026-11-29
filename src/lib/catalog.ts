@@ -227,6 +227,11 @@ export function getProductPrice(product: CatalogProduct, serving?: string): numb
   return product.price;
 }
 
+export const SEASONAL_PRODUCTS: CatalogProduct[] = [
+  { id: "winter-special-1", name: "Winter Special 1", desc: "", price: 10, addOns: [] },
+  { id: "winter-special-2", name: "Winter Special 2", desc: "", price: 10, addOns: [] },
+];
+
 export const BEST_SELLER_IDS = [
   "chocolate-chunks",
   "cookies-cream",

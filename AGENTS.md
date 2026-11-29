@@ -8,3 +8,6 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+- Keep seasonal product data in the shared catalog and reuse the existing selection provider so seasonal orders follow the same cart and checkout flow.
+- Scope the full-viewport winter background to the seasonal route; use a snowfall-distance variable so homepage card animation remains unchanged.
