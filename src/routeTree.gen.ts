@@ -9,26 +9,17 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as MatchaRouteImport } from './routes/matcha'
-import { Route as CookiesRouteImport } from './routes/cookies'
-import { Route as CoffeeRouteImport } from './routes/coffee'
-import { Route as CakesRouteImport } from './routes/cakes'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as CakesRouteImport } from './routes/cakes'
+import { Route as CoffeeRouteImport } from './routes/coffee'
+import { Route as CookiesRouteImport } from './routes/cookies'
+import { Route as MatchaRouteImport } from './routes/matcha'
+import { Route as SeasonalRouteImport } from './routes/seasonal'
 import { Route as AdminPhotosRouteImport } from './routes/admin.photos'
 
-const MatchaRoute = MatchaRouteImport.update({
-  id: '/matcha',
-  path: '/matcha',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const CookiesRoute = CookiesRouteImport.update({
-  id: '/cookies',
-  path: '/cookies',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const CoffeeRoute = CoffeeRouteImport.update({
-  id: '/coffee',
-  path: '/coffee',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CakesRoute = CakesRouteImport.update({
@@ -36,9 +27,24 @@ const CakesRoute = CakesRouteImport.update({
   path: '/cakes',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const CoffeeRoute = CoffeeRouteImport.update({
+  id: '/coffee',
+  path: '/coffee',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CookiesRoute = CookiesRouteImport.update({
+  id: '/cookies',
+  path: '/cookies',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MatchaRoute = MatchaRouteImport.update({
+  id: '/matcha',
+  path: '/matcha',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SeasonalRoute = SeasonalRouteImport.update({
+  id: '/seasonal',
+  path: '/seasonal',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AdminPhotosRoute = AdminPhotosRouteImport.update({
@@ -53,6 +59,7 @@ export interface FileRoutesByFullPath {
   '/coffee': typeof CoffeeRoute
   '/cookies': typeof CookiesRoute
   '/matcha': typeof MatchaRoute
+  '/seasonal': typeof SeasonalRoute
   '/admin/photos': typeof AdminPhotosRoute
 }
 export interface FileRoutesByTo {
@@ -61,6 +68,7 @@ export interface FileRoutesByTo {
   '/coffee': typeof CoffeeRoute
   '/cookies': typeof CookiesRoute
   '/matcha': typeof MatchaRoute
+  '/seasonal': typeof SeasonalRoute
   '/admin/photos': typeof AdminPhotosRoute
 }
 export interface FileRoutesById {
@@ -70,6 +78,7 @@ export interface FileRoutesById {
   '/coffee': typeof CoffeeRoute
   '/cookies': typeof CookiesRoute
   '/matcha': typeof MatchaRoute
+  '/seasonal': typeof SeasonalRoute
   '/admin/photos': typeof AdminPhotosRoute
 }
 export interface FileRouteTypes {
@@ -80,9 +89,17 @@ export interface FileRouteTypes {
     | '/coffee'
     | '/cookies'
     | '/matcha'
+    | '/seasonal'
     | '/admin/photos'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/cakes' | '/coffee' | '/cookies' | '/matcha' | '/admin/photos'
+  to:
+    | '/'
+    | '/cakes'
+    | '/coffee'
+    | '/cookies'
+    | '/matcha'
+    | '/seasonal'
+    | '/admin/photos'
   id:
     | '__root__'
     | '/'
@@ -90,6 +107,7 @@ export interface FileRouteTypes {
     | '/coffee'
     | '/cookies'
     | '/matcha'
+    | '/seasonal'
     | '/admin/photos'
   fileRoutesById: FileRoutesById
 }
@@ -99,30 +117,17 @@ export interface RootRouteChildren {
   CoffeeRoute: typeof CoffeeRoute
   CookiesRoute: typeof CookiesRoute
   MatchaRoute: typeof MatchaRoute
+  SeasonalRoute: typeof SeasonalRoute
   AdminPhotosRoute: typeof AdminPhotosRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/matcha': {
-      id: '/matcha'
-      path: '/matcha'
-      fullPath: '/matcha'
-      preLoaderRoute: typeof MatchaRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/cookies': {
-      id: '/cookies'
-      path: '/cookies'
-      fullPath: '/cookies'
-      preLoaderRoute: typeof CookiesRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/coffee': {
-      id: '/coffee'
-      path: '/coffee'
-      fullPath: '/coffee'
-      preLoaderRoute: typeof CoffeeRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/cakes': {
@@ -132,11 +137,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CakesRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/coffee': {
+      id: '/coffee'
+      path: '/coffee'
+      fullPath: '/coffee'
+      preLoaderRoute: typeof CoffeeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cookies': {
+      id: '/cookies'
+      path: '/cookies'
+      fullPath: '/cookies'
+      preLoaderRoute: typeof CookiesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/matcha': {
+      id: '/matcha'
+      path: '/matcha'
+      fullPath: '/matcha'
+      preLoaderRoute: typeof MatchaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/seasonal': {
+      id: '/seasonal'
+      path: '/seasonal'
+      fullPath: '/seasonal'
+      preLoaderRoute: typeof SeasonalRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/admin/photos': {
@@ -155,6 +181,7 @@ const rootRouteChildren: RootRouteChildren = {
   CoffeeRoute: CoffeeRoute,
   CookiesRoute: CookiesRoute,
   MatchaRoute: MatchaRoute,
+  SeasonalRoute: SeasonalRoute,
   AdminPhotosRoute: AdminPhotosRoute,
 }
 export const routeTree = rootRouteImport
